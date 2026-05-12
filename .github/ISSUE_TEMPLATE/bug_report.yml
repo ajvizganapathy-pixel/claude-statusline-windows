@@ -1,0 +1,46 @@
+name: Bug report
+description: Status line not showing, broken icons, install failure — anything off
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before filing, please check **docs/TROUBLESHOOTING.md** — it covers the top 6 causes.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      placeholder: Status line just shows boxes / never appears / install crashed / ...
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 23H2
+  - type: input
+    id: python
+    attributes:
+      label: Python version (output of `python --version`)
+      placeholder: Python 3.12.0
+  - type: input
+    id: claude
+    attributes:
+      label: Claude Code version (output of `claude --version`)
+      placeholder: 2.1.139
+  - type: input
+    id: terminal
+    attributes:
+      label: Terminal
+      placeholder: Windows Terminal / PowerShell 7 / CMD
+  - type: textarea
+    id: settings
+    attributes:
+      label: Your `statusLine` block in settings.json
+      render: json
+  - type: textarea
+    id: selftest
+    attributes:
+      label: Output of the self-test
+      description: Run the diagnostic at the bottom of TROUBLESHOOTING.md and paste the output.
+      render: shell

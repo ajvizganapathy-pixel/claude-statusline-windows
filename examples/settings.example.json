@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git *)",
+      "Bash(npm *)",
+      "Bash(python *)",
+      "WebFetch(domain:docs.claude.com)"
+    ]
+  },
+  "effortLevel": "medium",
+  "autoUpdatesChannel": "latest",
+  "theme": "dark",
+  "statusLine": {
+    "type": "command",
+    "command": "\"C:/Python312/python.exe\" \"C:/Users/YOUR_USERNAME/.claude/statusline.py\"",
+    "padding": 0
+  }
+}
